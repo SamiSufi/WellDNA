@@ -1,0 +1,2 @@
+# WellDNA
+Interactive real Volve well survey explorer. Run `pip install -r requirements.txt` then `streamlit run app.py`. On Streamlit Cloud choose app.py on main. Dataset is bundled unmodified under its own Equinor Volve data licence (not MIT); see DATA_LICENSE.txt and DATA_README.md. Production workbook is optional and uploaded by the visitor. Local offsets cannot support interwell clearance. No completion geometry or drilling dates are supplied. Research only. Code syntax checked; runtime not tested locally because pyarrow and Streamlit are unavailable.

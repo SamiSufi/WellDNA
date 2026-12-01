@@ -1,0 +1,27 @@
+Volve field (Norwegian North Sea): definitive directional surveys of 26 wellbores from the EDM well engineering database (Equinor, Volve data village), standardized (Open Well Data) (release 1.6.0)
+© 2026 Daniel Delgado-Uriarte for the standardization (sole creator of this standardized copy). Open Well Data™.
+
+Licence of this standardized copy: The Equinor Volve data licence
+Full text: https://www.equinor.com/content/dam/statoil/documents/what-we-do/Equinor-HRS-Terms-and-conditions-for-licence-to-data-Volve.pdf
+
+Licence scope: this standardized copy, data included, is distributed under the Equinor Volve data licence of the source (the Equinor Volve data licence (Equinor HRS terms and conditions for licence to data - Volve)); the standardization, structure and documentation by the author are offered under the same terms.
+
+This standardized copy is licensed under the Equinor Volve data licence (https://www.equinor.com/content/dam/statoil/documents/what-we-do/Equinor-HRS-Terms-and-conditions-for-licence-to-data-Volve.pdf), as the source requires; the licence does not allow selling the data. The original data is licensed under the Equinor Volve data licence (Equinor HRS terms and conditions for licence to data - Volve) at its source; credit its provider as well as Open Well Data. © 2026 Daniel Delgado-Uriarte for the standardization. Provided as is, without warranty; values reproduced as reported by the source; not for regulatory, legal, safety or investment decisions; not affiliated with or endorsed by the data provider. Terms: https://openwelldata.org/terms/
+
+Original data and its licence
+-----------------------------
+The original data is provided under the Equinor Volve data licence (Equinor HRS terms and conditions for licence to data - Volve) at its source (https://www.equinor.com/energy/volve-data-sharing). Licence text: https://www.equinor.com/content/dam/statoil/documents/what-we-do/Equinor-HRS-Terms-and-conditions-for-licence-to-data-Volve.pdf
+
+The data may be used, copied and shared under the Equinor terms, but not sold; the same licence applies to this copy, as to volve-well-logs of Open Well Data 1.4.0. Not endorsed by Equinor or the former Volve licence partners.
+
+Attribution required by the source:
+
+Equinor ASA and the former Volve licence partners (ExxonMobil Exploration & Production Norway AS, Bayerngas Norge AS). Volve data village: EDM export «Volve F.edm.xml». https://www.equinor.com/energy/volve-data-sharing (Equinor Volve data licence). Changes: see README.
+
+Credit it as the source asks:
+
+Equinor ASA and the former Volve licence partners (ExxonMobil Exploration & Production Norway AS, Bayerngas Norge AS). Volve data village: EDM export «Volve F.edm.xml». https://www.equinor.com/energy/volve-data-sharing
+
+Source files obtained on 19 Oct 2026 (CDT) at the latest. This copy reflects the source as it was then; the source may have been updated or corrected since, so check it for current information.
+
+Changes made to the original data are listed in README.md ("What was changed").
