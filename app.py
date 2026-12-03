@@ -17,7 +17,8 @@ def surveys(raw):
     return d.dropna(subset=['source_well_id','md','tvd','east','north']).sort_values(['source_well_id','md'])
 try: d=surveys((ROOT/'volve-surveys-v16.zip').read_bytes())
 except Exception as e: st.error(str(e)); st.stop()
-st.title('WellDNA')
+st.markdown('''<div style="letter-spacing:3px;font-size:11px;color:#78cbd3;font-weight:600">WELLDNA / VOLVE FIELD</div>''',unsafe_allow_html=True)
+st.title('Explore beneath the surface')
 st.caption('BELOW THE SURFACE  •  Explore real oil wells in the Norwegian North Sea')
 wells=sorted(d.source_well_id.unique())
 well=st.selectbox('Choose a real well',wells,index=wells.index('15/9-F-1 C') if '15/9-F-1 C' in wells else 0)
@@ -28,8 +29,8 @@ if page=='Explore in 3D':
     cols=['east','north','tvd','md','inclination','azimuth','dogleg_severity']
     payload=w[cols].to_json(orient='records')
     html=(ROOT/'explorer.html').read_text().replace('__SURVEY__',payload)
-    components.html(html,height=650,scrolling=False)
-    st.caption('Actual surveyed path; tube thickness, ocean and rock layers are illustrative, not measured. Local coordinates; not for collision or operational decisions. Depth datum: mean sea level.')
+    components.html(html,height=700,scrolling=False)
+    st.caption('Actual surveyed path; tube thickness, platform, ocean and rock layers are illustrative, not measured. Local coordinates; not for collision or operational decisions. Depth datum: mean sea level.')
     with st.expander('Alternative technical 3D view (if the interactive scene does not load)'):
         fig=go.Figure(go.Scatter3d(x=w.east,y=w.north,z=-w.tvd,mode='lines',line=dict(width=8,color=w.md,colorscale='Viridis',showscale=True)))
         fig.update_layout(template='plotly_dark',height=500,scene=dict(aspectmode='data',xaxis_title='East (m)',yaxis_title='North (m)',zaxis_title='Elevation MSL (m)'))

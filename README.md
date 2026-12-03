@@ -1,2 +1,5 @@
 # WellDNA — Below the surface
 A simplified Streamlit shell with a custom Three.js/WebGL explorer, production history and engineering views. Deploy app.py on Streamlit Cloud. Three.js is loaded from jsDelivr and requires WebGL; an alternative Plotly view is included. The tube diameter and geological layers are illustrative, not physical measurements. The animation reveals survey geometry, not drilling dates. Survey offsets are local and cannot support interwell separation. Production workbook remains visitor-uploaded; redistribution rights for the supplied copy have not been verified. Dataset is bundled unmodified under the Equinor Volve data licence; see DATA_LICENSE.txt and DATA_README.md. Research and education only. Python and JavaScript syntax checked; full runtime not tested locally.
+
+### Enhanced 3D explorer
+Procedural illustrative rock cutaway and platform, clickable surveyed station markers, camera follow mode and optional fullscreen. The survey path remains unchanged; platform, geology and visual tube diameter are not measured. Fullscreen depends on browser iframe permissions.
